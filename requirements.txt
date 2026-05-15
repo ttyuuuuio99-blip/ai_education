@@ -1,0 +1,10 @@
+# 멀티유저 RAG Streamlit 앱 (multiusers.py) — Streamlit Cloud / 로컬 공통
+streamlit>=1.32,<2
+python-dotenv>=1.0,<2
+supabase>=2,<3
+openai>=1.34,<2
+langchain-openai>=0.2,<0.3
+langchain-community>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-text-splitters>=0.3,<0.4
+pypdf>=4.2,<5
